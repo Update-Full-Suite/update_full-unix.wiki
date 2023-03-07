@@ -1,1 +1,1 @@
-Give this project a star if it helped you!
+Give this project a star and let others know if it helped you!

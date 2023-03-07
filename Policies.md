@@ -28,3 +28,8 @@ GNU General Public License for more details.
 
 >You should have received a copy of the GNU General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+## Warranty Disclaimer
+> As stated in the GNU Public License Version 3, this program is passionately created and "distributed in the hope that is will be useful", and is regularly tested on a wide variety of Shells, Operating Systems, and other digital environments/variables.
+> HOWEVER, there is neither an explicit nor "implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+> I am NOT responsible for any damage or inconveniences done on a system by the end user or any possible third parties, nevertheless I DO intend to create a useful quality product.

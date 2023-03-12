@@ -8,6 +8,6 @@ The Update_Full suite is a (soon to be!) series of scripts that allows a user to
 It can be used on a personal machine, a home-lab, or even an enterprise server if desired.
 
 This specific UNIX edition is developed for maximum compatibility with different UNIX "flavors", including Linux, BSD, and even MacOS!
-It was developed with the POSIX standards in mind, in order for it be be able to work on a wide variety of popular and widely-used shells.
+It was developed with the POSIX standards and portability in mind, in order for it be be able to work on a wide variety of popular and widely-used shells.
 
-Read further for more details! (IN DEVELOPMENT)
+Read further for more details!

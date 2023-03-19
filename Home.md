@@ -4,7 +4,7 @@ I hope that this wiki will serve as an in-depth guide to give more insight on th
 
 ***
 
-The Update_Full suite is a (soon to be!) series of scripts that allows a user to safely update their computer, while maximizing compatibility.
+The Update_Full suite is a (soon to be!) series of scripts that allows a user to safely and completely update their computer, while maximizing compatibility.
 It can be used on a personal machine, a home-lab, or even an enterprise server if desired.
 
 This specific UNIX edition is developed for maximum compatibility with different UNIX "flavors", including Linux, BSD, and even MacOS!
